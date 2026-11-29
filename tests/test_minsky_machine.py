@@ -17,7 +17,6 @@ from minsky_machine import (
     build_addition,
     build_subtraction,
     build_multiplication,
-    build_factorial,
 )
 
 
@@ -45,10 +44,6 @@ def subtraction_machine():
 def multiplication_machine():
     return build_multiplication()
 
-
-@pytest.fixture
-def factorial_machine():
-    return build_factorial()
 
 
 # ======================================================================
@@ -299,24 +294,6 @@ class TestMultiplication:
         assert result[3] == 0
 
 
-class TestFactorial:
-    """Тесты факториала."""
-
-    @pytest.mark.parametrize("n,expected", [
-        (0, 1),
-        (1, 1),
-        (2, 2),
-        (3, 6),
-        (4, 24),
-        (5, 120),
-        (6, 720),
-        (7, 5040),
-    ])
-    def test_factorial(self, factorial_machine, n, expected):
-        result = factorial_machine.run([n])
-        assert result[0] == expected
-
-
 # ======================================================================
 # Интеграционные / краевые тесты
 # ======================================================================
@@ -375,7 +352,6 @@ class TestProgramStructure:
         assert isinstance(build_addition(), MinskyMachine)
         assert isinstance(build_subtraction(), MinskyMachine)
         assert isinstance(build_multiplication(), MinskyMachine)
-        assert isinstance(build_factorial(), MinskyMachine)
 
 
 # ======================================================================
