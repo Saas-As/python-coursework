@@ -4,7 +4,7 @@
 ![PySide6](https://img.shields.io/badge/PySide6-6.4%2B-green)
 ![pytest](https://img.shields.io/badge/pytest-48%20passed-brightgreen)
 
-**Дисциплина:** Теория алгоритмов 
+**Дисциплина:** Теория алгоритмов  
 **Язык реализации:** Python 3  
 **Год:** 2026
 
@@ -307,5 +307,3 @@ minsky_coursework/
 8.	pytest Documentation: API and Builtin Fixtures. — URL: https://docs.pytest.org/en/stable/reference.html (дата обращения: 15.11.2026). 
 9.	Python 3 Documentation: unittest — Unit testing framework. — URL: https://docs.python.org/3/library/unittest.html (дата обращения: 16.11.2026).
 10.	Python 3 Documentation: dataclasses — Data Classes. — URL: https://docs.python.org/3/library/dataclasses.html (дата обращения: 16.11.2026).
-
-```
