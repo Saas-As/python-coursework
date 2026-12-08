@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>{% block title %}Minsky Machine{% endblock %}</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <a href="/">🏠 Главная</a>
+    <a href="/docs" target="_blank">📘 API</a>
+  </header>
+  <main>{% block content %}{% endblock %}</main>
+</body>
+</html>

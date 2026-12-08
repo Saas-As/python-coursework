@@ -186,3 +186,5 @@ minsky_coursework/
 6. Esolang. Minsky machine. https://esolangs.org/wiki/Minsky_machine
 
 ---
+
+*Работа выполнена в рамках курсового проектирования.*
